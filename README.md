@@ -79,6 +79,7 @@ There is another file [`NonModernCMake.md`](NonModernCMake.md) with other links 
 * [pmm](https://github.com/AnotherFoxGuy/pmm) - PMM is a module for CMake that manages... package managers. [```[MIT]```][MIT]
 * [cpm](https://github.com/TheLartians/CPM) - A setup-free CMake + git dependency manager. [```[MIT]```][MIT]
 * [FetchDependency](https://github.com/jpetrie/fetch-dependency) - Configuration-time retrieval, configuration and building of dependencies. [```[MIT]```][MIT]
+* [CLAP](https://github.com/BRATAN-CORP/clap) - Command-line tool that configures and builds CMake projects with Ninja and a managed Zig/Clang toolchain. [```[MIT]```][MIT]
 
 ## Modules
 
